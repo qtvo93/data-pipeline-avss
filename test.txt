@@ -1,0 +1,14 @@
+=== Classification Metrics ===
+           class  support precision    recall        f1 per_class_accuracy
+           whale       61  0.966667   0.95082  0.958678            0.95082
+            fish       13       1.0       1.0       1.0                1.0
+    unidentified       16  0.941176       1.0  0.969697                1.0
+        physical       21  0.909091  0.952381  0.930233           0.952381
+           ships       14       1.0  0.857143  0.923077           0.857143
+  communications       40  0.926829      0.95  0.938272               0.95
+           sonar       42       1.0       1.0       1.0                1.0
+         torpedo       12       1.0       1.0       1.0                1.0
+         OVERALL      219                                                 
+       macro_avg      219   0.96797  0.963793  0.964994                   
+    weighted_avg      219  0.964336   0.96347  0.963394                   
+overall_accuracy      219                                          0.96347

@@ -1,0 +1,17 @@
+[project]
+name = "data-curation-pipeline"
+version = "0.1.0"
+authors = [{"name" = "Quoc Thinh Vo", "email" = "qv23@drexel.edu"}]
+description = "Pipeline for data curation and baseline"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "black>=25.9.0",
+    "matplotlib>=3.9.4",
+    "pandas>=2.3.3",
+    "pydub>=0.25.1",
+    "torch>=2.8.0",
+    "torchaudio>=2.11.0",
+    "torchvision>=0.23.0",
+    "typer>=0.23.2",
+]
