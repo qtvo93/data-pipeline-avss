@@ -2,7 +2,23 @@ Overview
 --------
 This repository contains the data curation and baseline training pipeline used in the paper. The commands below reproduce the core steps from data preparation through cross-domain evaluation on ShipsEar.
 
-All runnable commands are shown prefixed with `uv run python3` as requested.
+## This codebase was developed as part of the experiments for the following papers
+Codebase Author: Quoc Thinh Vo - qv23 [at] drexel [dot] edu
+
+If you find this code useful and use it, in whole or in part, please consider citing the following papers:
+
+#### [Underwater Source Detection and Classification for Signal-Based Surveillance: Audio Dataset Curation and Cross-Domain Evaluation](https://ieeexplore.ieee.org/document/11814749)
+Published in 2026 22nd IEEE Conference on Advanced Video and Signal Based Surveillance (AVSS)
+```bibtex
+@INPROCEEDINGS{Vo2026-datapipeline,
+  author={Vo, Quoc Thinh and Han, David},
+  booktitle={2026 22nd IEEE International Conference on Advanced Visual and Signal-Based Systems (AVSS)}, 
+  title={Underwater Source Detection and Classification for Signal-Based Surveillance: Audio Dataset Curation and Cross-Domain Evaluation}, 
+  year={2026},
+  pages={1-6},
+  doi={10.1109/AVSS69871.2026.11814749}}
+}
+```
 
 Reproduction steps
 ------------------
@@ -62,4 +78,4 @@ Notes
 -----
 - The `segment` command is a simple helper for fixed-length 1s segmentation. Manual curation (removing irrelevant parts) must be done before segmentation to ensure label quality.
 - The model is trained on the original 8 classes. For evaluation on ShipsEar we run 8-class inference and then map predictions to binary (ships vs ambient) using `convert_predictions_8class_to_binary.py`.
-- If you need to install dependencies, use your preferred installer but prefix `python3` VM commands with `uv run` per your environment. The project lists `typer` and other deps in `pyproject.toml`.
+- If you need to install dependencies, use your preferred installer but prefix `python3` VM commands with `uv run` per your environment. The project lists other deps in `pyproject.toml`.
